@@ -1,0 +1,62 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import services from '../data/services.json';
+interface Props {
+  lang: 'ar' | 'en';
+  service: (typeof services)[number];
+}
+const {lang, service} = Astro.props;
+const ar = lang === 'ar';
+const t = service[lang];
+const base = ar ? '' : '/en';
+const assessment = `${base}/?service=${service.slug}#assessment`;
+const erp = service.slug === 'erp';
+const related = services.filter(s => s.slug !== service.slug).slice(0, 3);
+---
+<SiteLayout lang={lang} title={`${t.name} | OneStep`} description={t.description} route={`/services/${service.slug}/`}>
+  <section class="detail-hero dark" style={`--detail-photo:url('/assets/${service.image}.webp')`}>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ar ? 'مسار التنقل' : 'Breadcrumb'}>
+        <a href={`${base}/`}>{ar ? 'الرئيسية' : 'Home'}</a><span aria-hidden="true">/</span><a href={`${base}/services/`}>{ar ? 'خدماتنا' : 'Services'}</a><span aria-hidden="true">/</span><span aria-current="page">{t.name}</span>
+      </nav>
+      <div class="detail-hero-grid">
+        <div>
+          <span class="eyebrow">{ar ? 'خبرات OneStep' : 'OneStep expertise'} · {String(service.id).padStart(2,'0')}</span>
+          <h1>{t.name}</h1>
+          <p>{t.description}</p>
+          <div class="actions"><a class="gold" href={assessment}>{ar ? 'اطلب جلسة تقييم' : 'Request an assessment'} <span aria-hidden="true">↗</span></a><a class="outline" href="#deliverables">{ar ? 'اكتشف الخدمة' : 'Explore deliverables'}</a></div>
+        </div>
+        <div class="detail-photo" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+  <div class="facts service-facts"><div class="wrap"><div><strong>08</strong>{ar ? 'تخصصات تشغيلية واستشارية' : 'Service specialties'}</div><div><strong>05</strong>{ar ? 'مراحل عمل' : 'Methodology stages'}</div><div><strong>60</strong>{ar ? 'دقيقة لجلسة تقييم أولية' : 'Minute initial assessment'}</div></div></div>
+  <section class="paper detail-challenges" id="challenges">
+    <div class="wrap"><span class="eyebrow">{ar ? 'التحديات' : 'The challenge'}</span><h2>{ar ? 'هل تواجه هذه التحديات؟' : 'Are you facing these challenges?'}</h2>
+      <div class="challenge-grid">
+        {t.challenges.map((c,i)=><article class="challenge-card"><span class="challenge-no" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><h3>{c}</h3></article>)}
+      </div>
+    </div>
+  </section>
+  <section class="paper service-deliverables" id="deliverables">
+    <div class="wrap"><span class="eyebrow">{ar ? 'كيف ندعم أعمالك' : 'How we support you'}</span><h2>{erp ? (ar ? 'من متطلبات عملك إلى نظام يعمل' : 'From requirements to a working system') : (ar ? 'نماذج تقديم الخدمة' : 'Service delivery models')}</h2>
+      <div class="offer-grid">
+        <article class="offer-card" style={`--offer-photo:url('/assets/${service.image}.webp')`}>
+          <span class="offer-kicker">{erp ? '01' : (ar ? 'دعم مستمر' : 'Ongoing support')}</span>
+          <h3>{erp ? (ar ? 'قبل التنفيذ: الفهم والتصميم' : 'Before implementation') : (ar ? 'الدعم التشغيلي المستمر' : 'Operational support')}</h3>
+          <ul>{t.primary.map(item=><li>{item}</li>)}</ul>
+        </article>
+        <article class="offer-card" style="--offer-photo:url('/assets/pmo.webp')">
+          <span class="offer-kicker">{erp ? '02' : (ar ? 'خبرة متخصصة' : 'Specialist advice')}</span>
+          <h3>{erp ? (ar ? 'أثناء التنفيذ وحتى التسليم' : 'Implementation through handover') : (ar ? 'الدور الاستشاري' : 'Advisory services')}</h3>
+          <ul>{t.secondary.map(item=><li>{item}</li>)}</ul>
+        </article>
+      </div>
+      <aside class="responsibility-note"><span aria-hidden="true">✓</span><div><h3>{ar ? 'وضوح الأدوار والمسؤوليات' : 'Clear roles and responsibilities'}</h3><p>{t.note}</p></div></aside>
+    </div>
+  </section>
+  <section class="dark detail-cta"><div class="wrap"><div><span class="eyebrow">{ar ? 'خطوتك التالية' : 'Your next step'}</span><h2>{ar ? 'لنبدأ بفهم احتياجات شركتك.' : 'Start with a clear view of your needs.'}</h2><p>{ar ? 'جلسة تقييم أولية لمدة 60 دقيقة لتحديد الأولويات والخدمة الأنسب.' : 'A 60-minute initial assessment to identify priorities and the right support.'}</p></div><a class="gold" href={assessment}>{ar ? 'اطلب جلسة تقييم' : 'Request an assessment'} <span aria-hidden="true">↗</span></a></div></section>
+  <section class="paper related-services"><div class="wrap"><span class="eyebrow">{ar ? 'مجالات أخرى' : 'Explore further'}</span><h2>{ar ? 'خدمات أخرى تدعم أعمالك' : 'More ways to support your business'}</h2><div class="services">
+    {related.map(s=><a class="service" href={`${base}/services/${s.slug}/`} style={`--photo:url('/assets/${s.image}.webp')`}><span class="service-number" aria-hidden="true">{String(s.id).padStart(2,'0')}</span><strong>{s[lang].name}</strong><span class="card-arrow" aria-hidden="true">↗</span></a>)}
+  </div><div class="section-end"><a class="text-link" href={`${base}/services/`}>{ar ? 'عرض جميع الخدمات' : 'View all services'} <span aria-hidden="true">↗</span></a></div></div></section>
+</SiteLayout>

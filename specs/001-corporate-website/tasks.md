@@ -1,0 +1,33 @@
+# Tasks — OneStep Corporate Website
+All tasks pending. T001–T003 are pre-implementation gates. T004+ requires authorization. T004 depends on T003; T005/T006 depend on T004; T007–T009 depend on T005/T006; T010 depends on T005; T011/T012 depend on T004 and relevant pages; T013/T014 depend on all implementation tasks; T015 depends on T014. No public deploy authorized.
+
+- [ ] T001 Audit actual repo, branch, dirty worktree, dependencies, routes and prior screenshots; report reuse plan [FR-023 FR-026 QR-005]
+  - Acceptance evidence: audit report; no writes.
+- [ ] T002 Review corrected bilingual homepage, finance, ERP, assessment and menu comps; approve asset manifest [FR-024 FR-025 QR-001]
+  - Acceptance evidence: signed visual review and rights manifest.
+- [ ] T003 Reconcile approved artifacts and existing repository; confirm implementation authorization [QR-005]
+  - Acceptance evidence: clean scope and explicit approval.
+- [ ] T004 Set up typed locale content, central business config, tokens and static route registry [FR-001 FR-023 FR-026]
+  - Acceptance evidence: typecheck and locale parity.
+- [ ] T005 Build shared header, menu, footer, language switch and localized 404 [FR-002 FR-015 FR-016 FR-018]
+  - Acceptance evidence: keyboard, route and status tests.
+- [ ] T006 Prepare optimized hero and eight distinct service images with provenance [FR-024 FR-025 QR-001 QR-003]
+  - Acceptance evidence: manifest and transfer budget checks.
+- [ ] T007 Implement bilingual homepage including all required sections and corrected proof strip [FR-003 FR-008 FR-009 FR-010 FR-027 QR-001]
+  - Acceptance evidence: desktop/mobile visual comparison and content checks.
+- [ ] T008 Implement services index and eight service details, including ERP special model and responsibility limits [FR-004 FR-005 FR-006 FR-010]
+  - Acceptance evidence: all 16 localized service details and source review.
+- [ ] T009 Implement About, sectors, methodology and contact pages [FR-002 FR-007 FR-008 FR-009 FR-011]
+  - Acceptance evidence: locale parity and verified copy.
+- [ ] T010 Implement structured inquiry, validation, preview and explicit WhatsApp handoff; direct phone/email [FR-010 FR-011 FR-012 FR-013 FR-014]
+  - Acceptance evidence: edge case and no-storage tests.
+- [ ] T011 Implement privacy page and no tracking, secure headers and dependency checks [FR-022 QR-004]
+  - Acceptance evidence: privacy approval and network inspection.
+- [ ] T012 Implement metadata, canonical/hreflang, sitemap, robots and structured data; protected staging [FR-019 FR-020 FR-021]
+  - Acceptance evidence: crawler and access tests.
+- [ ] T013 Test responsive layouts, reduced motion, keyboard, contrast, zoom and screen reader [FR-016 FR-017 FR-027 QR-002]
+  - Acceptance evidence: automated and manual evidence.
+- [ ] T014 Run build, cross-browser E2E, user journey, performance and security tests [QR-002 QR-003 QR-004 QR-005]
+  - Acceptance evidence: QA report; INP unmeasured if no field data.
+- [ ] T015 Prepare CI, content guide, deployment and rollback instructions; resolve release blockers [FR-026 FR-021 QR-005]
+  - Acceptance evidence: release checklist and explicit approval.

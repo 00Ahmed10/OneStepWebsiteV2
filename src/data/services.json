@@ -1,0 +1,426 @@
+[
+  {
+    "id": 1,
+    "slug": "finance",
+    "image": "finance",
+    "sourcePage": 8,
+    "ar": {
+      "name": "المالية",
+      "description": "إدارة مالية تشغيلية ورقابية عن بُعد تربط كل ريال بمشروعه.",
+      "challenges": [
+        "سيولة ناقصة رغم الأرباح",
+        "عدم وضوح ربحية المشاريع",
+        "تأخر التحصيل والمستخلصات",
+        "غياب الموازنات وتأخر التقارير"
+      ],
+      "primary": [
+        "التقارير الإدارية الشهرية",
+        "متابعة التدفقات النقدية",
+        "متابعة التحصيل والمدفوعات",
+        "متابعة الفواتير والمستخلصات",
+        "مسك الدفاتر والمطابقات البنكية عبر مكتب محاسبي شريك"
+      ],
+      "secondary": [
+        "الموازنات والتخطيط المالي",
+        "هيكلة التكاليف ومراكز تكلفة المشاريع",
+        "تجهيز ملف التمويل البنكي",
+        "ربحية المشاريع وجلسة مالية شهرية"
+      ],
+      "note": "خدمات مسك الدفاتر والزكاة والضريبة تُقدّم عبر مكتب محاسبي شريك مرخّص من الهيئة السعودية للمراجعين والمحاسبين، وفق البروفايل التعريفي."
+    },
+    "en": {
+      "name": "Finance",
+      "description": "Remote financial operations and oversight that connect costs and cash flow to your projects.",
+      "challenges": [
+        "Cash shortages despite reported profit",
+        "Unclear project profitability",
+        "Delayed collections and progress claims",
+        "Missing budgets and late reporting"
+      ],
+      "primary": [
+        "Monthly management reports",
+        "Cash flow monitoring",
+        "Receivables and payables follow-up",
+        "Invoice and progress claim tracking",
+        "Bookkeeping and bank reconciliation through an accounting partner"
+      ],
+      "secondary": [
+        "Budgeting and financial planning",
+        "Cost structure and project cost centers",
+        "Bank financing readiness",
+        "Project profitability and monthly financial advisory"
+      ],
+      "note": "According to the company profile, bookkeeping, zakat and tax services are provided through an accounting partner licensed by the Saudi Organization for Chartered and Professional Accountants."
+    }
+  },
+  {
+    "id": 2,
+    "slug": "hr",
+    "image": "hr",
+    "sourcePage": 10,
+    "ar": {
+      "name": "الموارد البشرية",
+      "description": "تشغيل إداري ومتابعة الالتزام والموارد البشرية، مع بقاء القرار النهائي بيدك.",
+      "challenges": [
+        "انتهاء الوثائق والرخص دون تنبيه",
+        "أخطاء وتأخر مسير الرواتب",
+        "وقت طويل في المعاملات الحكومية",
+        "غياب السياسات ووضوح تكلفة العمالة"
+      ],
+      "primary": [
+        "المنصات الحكومية والالتزام النظامي",
+        "الحضور والإجازات وإعداد مسير الرواتب",
+        "تنسيق التوظيف حتى مباشرة العمل",
+        "ملفات الموظفين والخطابات والانضباط"
+      ],
+      "secondary": [
+        "فحص الالتزام والوثائق المنتهية",
+        "السياسات والأوصاف الوظيفية والدرجات",
+        "تحليل القوى العاملة والتكلفة والتوطين"
+      ],
+      "note": "نعمل بالصلاحيات التي تفوضها؛ الاعتماد النهائي والدفع يبقيان بيد العميل."
+    },
+    "en": {
+      "name": "HR & Administration",
+      "description": "HR operations and compliance coordination, with final decisions remaining with your company.",
+      "challenges": [
+        "Expired documents and permits",
+        "Payroll errors and delays",
+        "Time-consuming government transactions",
+        "Unclear policies and workforce costs"
+      ],
+      "primary": [
+        "Government platforms and compliance coordination",
+        "Attendance, leave and payroll preparation",
+        "Recruitment coordination through onboarding",
+        "Employee records, correspondence and relations"
+      ],
+      "secondary": [
+        "Compliance health check and document review",
+        "Policies, job descriptions and grading",
+        "Workforce cost and localization analysis"
+      ],
+      "note": "Work is performed within delegated permissions; final approvals and payments remain with the client."
+    }
+  },
+  {
+    "id": 3,
+    "slug": "pmo",
+    "image": "pmo",
+    "sourcePage": 12,
+    "ar": {
+      "name": "مكتب إدارة المشاريع",
+      "description": "نقيّم ونبني ونشغّل مكتب إدارة مشاريع عن بُعد بمنهجية موحّدة.",
+      "challenges": [
+        "منهجيات مختلفة بين المشاريع",
+        "غياب الرؤية الشاملة للمحفظة",
+        "تأخر القرارات وتضارب الموارد",
+        "ارتفاع تكلفة بناء مكتب داخلي"
+      ],
+      "primary": [
+        "تشغيل المكتب وتجميع تقارير المحفظة",
+        "لوحة Power BI لمتابعة المشاريع",
+        "تنسيق توزيع الفرق والمعدات"
+      ],
+      "secondary": [
+        "تقييم نضج إدارة المشاريع",
+        "تأسيس الحوكمة والأدوار والصلاحيات",
+        "المنهجية والقوالب وتدريب الفريق",
+        "دعم وحدة المشاريع في ERP",
+        "حوكمة المحفظة والاستشارة التنفيذية"
+      ],
+      "note": "يُحدد نطاق الصلاحيات والمخرجات بالتعاون مع العميل."
+    },
+    "en": {
+      "name": "PMO as a Service",
+      "description": "Assess, establish and operate a remote project management office with a consistent methodology.",
+      "challenges": [
+        "Inconsistent project methods",
+        "No consolidated portfolio view",
+        "Delayed decisions and competing resources",
+        "Cost of an internal PMO"
+      ],
+      "primary": [
+        "Remote PMO operation and portfolio reporting",
+        "Power BI portfolio dashboard",
+        "Team and equipment resource coordination"
+      ],
+      "secondary": [
+        "PMO maturity assessment",
+        "Governance, roles and authority setup",
+        "Methodology, templates and training",
+        "ERP projects module support",
+        "Portfolio governance and executive advisory"
+      ],
+      "note": "Scope, authority and deliverables are agreed with the client."
+    }
+  },
+  {
+    "id": 4,
+    "slug": "project-management",
+    "image": "projects",
+    "sourcePage": 14,
+    "ar": {
+      "name": "إدارة المشاريع",
+      "description": "ضبط يربط الموقع بالمكتب ويتيح متابعة الأداء والتكلفة والمخاطر بانتظام.",
+      "challenges": [
+        "اكتشاف خسائر المشروع بعد إغلاقه",
+        "تأخر تقارير المواقع",
+        "صعوبة توثيق الأعمال الإضافية",
+        "تأخر المواد والتسليم"
+      ],
+      "primary": [
+        "متابعة التقدم والتقارير الأسبوعية ومؤشرات SPI وCPI",
+        "ضبط التكلفة والميزانية",
+        "سجل المخاطر والمشكلات والتصعيد",
+        "توثيق التغييرات والأوامر التغييرية",
+        "متابعة المواد والوثائق وشهادات الإنجاز"
+      ],
+      "secondary": [
+        "التخطيط والجدولة والميزانية الأساسية",
+        "إغلاق المشروع والدروس المستفادة",
+        "دعم المناقصات والعروض الفنية والمالية",
+        "مراجعة أداء المشاريع مع الإدارة"
+      ],
+      "note": "تُحدد آلية المتابعة والتقارير بحسب نطاق كل مشروع."
+    },
+    "en": {
+      "name": "Project Management & Controls",
+      "description": "Connect site and office with structured progress, cost and risk monitoring.",
+      "challenges": [
+        "Project losses discovered at closure",
+        "Delayed site reports",
+        "Difficulty documenting variations",
+        "Delayed materials and handover"
+      ],
+      "primary": [
+        "Weekly progress reporting with SPI and CPI",
+        "Cost and budget control",
+        "Risk and issue register and escalation",
+        "Change and variation tracking",
+        "Materials, documents and completion certificates"
+      ],
+      "secondary": [
+        "Planning, scheduling and baseline budget",
+        "Project closure and lessons learned",
+        "Bid and tender support",
+        "Monthly management review"
+      ],
+      "note": "Monitoring and reporting are agreed for each project scope."
+    }
+  },
+  {
+    "id": 5,
+    "slug": "procurement",
+    "image": "procurement",
+    "sourcePage": 16,
+    "ar": {
+      "name": "المشتريات",
+      "description": "دورة شراء منضبطة من الطلب إلى السداد، بالتنسيق مع المخازن والمالية.",
+      "challenges": [
+        "شراء خارج الصلاحيات والميزانية",
+        "مقارنات أسعار غير موثقة",
+        "تأخر المواد وارتفاع تكلفتها",
+        "عدم ترابط مستندات الشراء"
+      ],
+      "primary": [
+        "مراجعة الطلبات وطلب العروض ومقارنتها",
+        "إعداد أوامر الشراء ومتابعة التوريد",
+        "متابعة اكتمال المستندات",
+        "تنسيق المطابقة الثلاثية",
+        "تقرير أداء المشتريات الشهري"
+      ],
+      "secondary": [
+        "تشخيص المشتريات وتقرير الفجوات",
+        "السياسات والصلاحيات والدورة المستندية",
+        "قوالب المناقصات والعقود واتفاقيات الإطار",
+        "مرافقة التطبيق ومراجعة الالتزام"
+      ],
+      "note": "إعداد أوامر الشراء وفق مصفوفة صلاحيات العميل؛ الاعتماد والسداد يبقيان بيده."
+    },
+    "en": {
+      "name": "Procurement & Supply Chain",
+      "description": "A structured procure-to-pay cycle coordinated with warehouse and finance functions.",
+      "challenges": [
+        "Purchases outside approval limits",
+        "Undocumented price comparisons",
+        "Delayed materials and higher costs",
+        "Disconnected procurement documentation"
+      ],
+      "primary": [
+        "Purchase requests, RFQs and bid comparisons",
+        "Purchase orders and delivery tracking",
+        "Procurement documentation compliance",
+        "Three-way match coordination",
+        "Monthly procurement performance report"
+      ],
+      "secondary": [
+        "Procurement diagnostic",
+        "Policies, authority and procure-to-pay design",
+        "Tender, contract and framework agreement templates",
+        "Implementation and compliance review"
+      ],
+      "note": "Purchase orders follow the client’s authority matrix; approval and payment remain with the client."
+    }
+  },
+  {
+    "id": 6,
+    "slug": "warehouse",
+    "image": "warehouse",
+    "sourcePage": 18,
+    "ar": {
+      "name": "المخازن والمخزون",
+      "description": "مخزون دقيق ومرئي، مع متابعة الحركة والاستهلاك وتكلفة المواد لكل مشروع.",
+      "challenges": [
+        "عدم تطابق الرصيد الفعلي والنظام",
+        "أصناف راكدة ونفاد أصناف أساسية",
+        "تحويلات غير موثقة",
+        "صعوبة تحديد مواقع الأصناف"
+      ],
+      "primary": [
+        "تحديث سجلات المخزون ومطابقة الحركات",
+        "متابعة الاستلام والصرف والتحويلات",
+        "مراقبة إعادة الطلب ومخزون الأمان",
+        "تقارير الأصناف الراكدة والتالفة",
+        "تحليل استهلاك المواد لكل مشروع"
+      ],
+      "secondary": [
+        "تشخيص المخازن بزيارة ميدانية وجرد عينة",
+        "تصميم المستودع وترميز المواقع",
+        "سياسات الاستلام والصرف والجرد",
+        "برنامج الجرد الدوري ومؤشرات الأداء"
+      ],
+      "note": "الاستلام والصرف الفعلي يتولاه أمين المستودع لدى العميل؛ المتابعة والتحليل عن بُعد مع زيارات مجدولة للجرد."
+    },
+    "en": {
+      "name": "Warehouse & Inventory",
+      "description": "Visible, accurate inventory records with material movements and project consumption tracking.",
+      "challenges": [
+        "Stock discrepancies",
+        "Slow-moving stock and stockouts",
+        "Undocumented transfers",
+        "Difficulty locating items"
+      ],
+      "primary": [
+        "Inventory records and reconciliation",
+        "Receipts, issues and transfer tracking",
+        "Reorder levels and safety stock monitoring",
+        "Slow-moving and obsolete stock reports",
+        "Material consumption by project"
+      ],
+      "secondary": [
+        "Warehouse diagnostic with site visit and sample count",
+        "Layout and location coding",
+        "Receipt, issue and stocktaking policies",
+        "Cycle count program and KPIs"
+      ],
+      "note": "Physical receipts and issues remain with the client’s warehouse keeper; remote monitoring and analysis are supported by scheduled stocktaking visits."
+    }
+  },
+  {
+    "id": 7,
+    "slug": "fleet-management",
+    "image": "fleet",
+    "sourcePage": 20,
+    "ar": {
+      "name": "إدارة الأسطول",
+      "description": "سجل موحّد وصيانة وقائية مجدولة وتكلفة تشغيل واضحة لكل مشروع.",
+      "challenges": [
+        "عدم وضوح مواقع المعدات وحالتها",
+        "الصيانة بعد الأعطال",
+        "انتهاء الوثائق والفحص",
+        "ارتفاع تكاليف الوقود والاستئجار"
+      ],
+      "primary": [
+        "سجل الأسطول وتوزيع المعدات",
+        "متابعة الوثائق والتأمين والفحص",
+        "جدولة الصيانة ومتابعة أوامر الإصلاح",
+        "متابعة الوقود والمخالفات والحوادث",
+        "تقرير الاستخدام وتكلفة التشغيل"
+      ],
+      "secondary": [
+        "تشخيص الأسطول والمعدات",
+        "سياسات الأسطول والعهد والصيانة",
+        "دراسة التملك مقابل الاستئجار",
+        "مراجعة الاستخدام والتكلفة وتوصيات الإحلال"
+      ],
+      "note": "الإصلاح الفعلي مسؤولية ورشة العميل أو مورديه المعتمدين؛ دورنا التخطيط والمتابعة والتحليل عن بُعد."
+    },
+    "en": {
+      "name": "Fleet Management",
+      "description": "A unified fleet register, preventive maintenance planning and visible operating costs by project.",
+      "challenges": [
+        "Limited visibility of equipment status",
+        "Reactive maintenance",
+        "Expired documents and inspections",
+        "Rising fuel and rental costs"
+      ],
+      "primary": [
+        "Fleet register and allocation",
+        "Document, insurance and inspection tracking",
+        "Preventive maintenance and repair order follow-up",
+        "Fuel, violations and incidents tracking",
+        "Utilization and operating cost reporting"
+      ],
+      "secondary": [
+        "Fleet and equipment diagnostic",
+        "Fleet, custody and maintenance policies",
+        "Buy-versus-rent analysis",
+        "Utilization, cost and replacement advisory"
+      ],
+      "note": "Physical repairs are performed by the client’s workshop or approved suppliers; our role is remote planning, monitoring and analysis."
+    }
+  },
+  {
+    "id": 8,
+    "slug": "erp",
+    "image": "erp",
+    "sourcePage": 22,
+    "ar": {
+      "name": "خدمات ERP",
+      "description": "من فهم متطلبات العمل إلى التحقق من النظام، نمثل جانب الأعمال أمام شريك التنفيذ.",
+      "challenges": [
+        "صعوبة اختيار النظام المناسب",
+        "غياب خطة واضحة مع شريك التنفيذ",
+        "فجوة بين إجراءات العمل والنظام",
+        "عدم جاهزية البيانات والتحقق"
+      ],
+      "primary": [
+        "اختيار النظام المناسب للمجال والميزانية",
+        "فهم متطلبات العمل وتوثيقها",
+        "تصميم الإجراءات وخرائط سير العمل",
+        "الاعتماد الداخلي قبل التسليم للشريك"
+      ],
+      "secondary": [
+        "ترجمة المتطلبات على النظام مع الشريك",
+        "متابعة الشريك حتى التسليم",
+        "تجهيز البيانات وتكويدها",
+        "التحقق من النظام واعتماده قبل التشغيل"
+      ],
+      "note": "الإعداد التقني للنظام مسؤولية شريك التنفيذ؛ دور OneStep تمثيل جانب الأعمال والتنسيق والتحقق."
+    },
+    "en": {
+      "name": "ERP Services",
+      "description": "From business requirements to system validation, represent the business side in coordination with the implementation partner.",
+      "challenges": [
+        "Difficulty choosing a suitable ERP",
+        "Unclear implementation plan",
+        "Gaps between business processes and the system",
+        "Data readiness and validation challenges"
+      ],
+      "primary": [
+        "ERP selection and cost fit",
+        "Business requirements documentation",
+        "Operating procedures and workflows",
+        "Internal sign-off before partner handover"
+      ],
+      "secondary": [
+        "Requirements-to-system mapping",
+        "Vendor follow-up through go-live",
+        "Data preparation and coding",
+        "System verification and validation"
+      ],
+      "note": "Technical system configuration is the implementation partner’s responsibility; OneStep represents business requirements, coordination and validation."
+    }
+  }
+]

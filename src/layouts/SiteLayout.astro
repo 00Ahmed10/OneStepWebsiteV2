@@ -1,0 +1,92 @@
+---
+import '@fontsource/ibm-plex-sans-arabic/400.css';
+import '@fontsource/ibm-plex-sans-arabic/500.css';
+import '@fontsource/ibm-plex-sans-arabic/600.css';
+import '@fontsource/ibm-plex-sans-arabic/700.css';
+import '@fontsource-variable/manrope';
+import '@fontsource-variable/alexandria';
+import services from '../data/services.json';
+interface Props {
+  lang: 'ar' | 'en';
+  title: string;
+  description: string;
+  route?: string;
+  hero?: boolean;
+}
+const { lang, title, description, route = '/', hero = false } = Astro.props;
+const ar = lang === 'ar';
+const base = ar ? '' : '/en';
+const other = ar ? '/en' : '';
+const home = `${base}/`;
+const serviceBase = `${base}/services/`;
+const serviceArea = route.startsWith('/services');
+const nav = ar ? [ ['about','من نحن'], ['models','نماذج التعاون'], ['industries','القطاعات'], ['method','منهجية العمل'], ['faq','الأسئلة الشائعة'], ['assessment','تواصل معنا'] ] : [ ['about','About'], ['models','Engagement'], ['industries','Industries'], ['method','Methodology'], ['faq','FAQ'], ['assessment','Contact'] ];
+---
+<!doctype html>
+<html lang={lang} dir={ar ? 'rtl' : 'ltr'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#071b2c" />
+    <title>{title}</title>
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/premium-v21.css" />
+    <link rel="stylesheet" href="/assets/reference-v22.css" />
+    {hero && <link rel="preload" as="image" href="/assets/hero-v21.webp" media="(min-width:851px)" />}
+    {hero && <link rel="preload" as="image" href="/assets/hero-v21-mobile.webp" media="(max-width:850px)" />}
+  </head>
+  <body class="v21">
+    <a class="skip-link" href="#main-content">{ar ? 'انتقل إلى المحتوى' : 'Skip to content'}</a>
+    <div class="top">
+      <div class="wrap">
+        <span class="top-contacts">
+          <a href="mailto:info@onestepcons.com">info@onestepcons.com</a><span aria-hidden="true">·</span>
+          <a href="tel:+966557792614" dir="ltr">+966 55 779 2614</a><span aria-hidden="true">·</span>
+          <a href="https://wa.me/966557792614">WhatsApp</a>
+        </span>
+        <a class="language-switch" href={`${other}${route}`} lang={ar ? 'en' : 'ar'}>{ar ? 'EN · English' : 'عربي · AR'}</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a href={home} class="brand" aria-label="OneStep"><img class="logo" src="/assets/brand-lockup.webp" alt="OneStep" width="440" height="112" /><span class="brand-tagline" dir={ar ? 'rtl' : 'ltr'}>{ar ? 'للاستشارات الإدارية والتطوير' : 'Management Consulting & Development'}</span></a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav"><span aria-hidden="true">☰</span> {ar ? 'القائمة' : 'Menu'}</button>
+        <nav class="links" id="nav" aria-label={ar ? 'التنقل الرئيسي' : 'Main navigation'}>
+          <a href={home} class={route === '/' ? 'active' : ''} aria-current={route === '/' ? 'page' : undefined}>{ar ? 'الرئيسية' : 'Home'}</a>
+          <a href={`${home}#about`}>{nav[0][1]}</a>
+          <details class="service-menu">
+            <summary class={serviceArea ? 'active' : ''}>{ar ? 'خدماتنا' : 'Services'} <span class="chevron" aria-hidden="true">⌄</span></summary>
+            <div class="menu-panel">
+              <div class="mega-heading"><span>{ar ? 'خبرات مترابطة تدعم أعمالك' : 'Integrated expertise for your business'}</span><a href={serviceBase}>{ar ? 'عرض كل الخدمات' : 'Explore all services'} <span aria-hidden="true">↗</span></a></div>
+              <div class="mega-grid">
+                {services.map(s => <a href={`${serviceBase}${s.slug}/`} aria-current={route === `/services/${s.slug}/` ? 'page' : undefined}>
+                  <span class="mega-no" aria-hidden="true">{String(s.id).padStart(2, '0')}</span><span>{s[lang].name}</span><span class="mega-arrow" aria-hidden="true">↗</span>
+                </a>)}
+              </div>
+            </div>
+          </details>
+          {nav.slice(1).map(([id,label]) => <a href={`${home}#${id}`}>{label}</a>)}
+        </nav>
+        <a class="gold header-cta" href={`${home}#assessment`}>{ar ? 'اطلب جلسة تقييم' : 'Request assessment'} <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="scroll-track" aria-hidden="true"><span></span></div>
+    </header>
+    <main id="main-content" tabindex="-1"><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a href={home} aria-label="OneStep"><img class="logo" src="/assets/brand-lockup.webp" alt="OneStep" width="440" height="112" loading="lazy" /></a>
+          <p>{ar ? 'شريكك التشغيلي والاستشاري عن بُعد. خبرات متخصصة وإدارة منضبطة بحجم شركتك.' : 'Your remote operational and advisory partner. Structured expertise for your next step.'}</p>
+          <span class="footer-location">{ar ? 'الرياض، المملكة العربية السعودية' : 'Riyadh, Saudi Arabia'}</span>
+        </div>
+        <div><h2>{ar ? 'استكشف' : 'Explore'}</h2><a href={`${home}#about`}>{ar ? 'من نحن' : 'About us'}</a><a href={serviceBase}>{ar ? 'جميع الخدمات' : 'All services'}</a><a href={`${home}#industries`}>{ar ? 'القطاعات' : 'Industries'}</a><a href={`${home}#method`}>{ar ? 'منهجية العمل' : 'Our methodology'}</a></div>
+        <div><h2>{ar ? 'تخصصاتنا' : 'Our expertise'}</h2><div class="footer-services">{services.map(s => <a href={`${serviceBase}${s.slug}/`}>{s[lang].name}</a>)}</div></div>
+        <div><h2>{ar ? 'لنبدأ بخطوة واحدة' : 'Take the first step'}</h2><a href="tel:+966557792614" dir="ltr">+966 55 779 2614</a><a href="mailto:info@onestepcons.com">info@onestepcons.com</a><a href="https://wa.me/966557792614">WhatsApp</a><a class="gold" href={`${home}#assessment`}>{ar ? 'اطلب جلسة تقييم' : 'Request assessment'}</a></div>
+      </div>
+      <div class="wrap footer-bottom"><span>© OneStep</span><span>{ar ? 'الدعم التشغيلي والاستشاري عن بُعد' : 'Remote operational & advisory services'}</span><a href={`${other}${route}`} lang={ar ? 'en' : 'ar'}>{ar ? 'English' : 'العربية'}</a></div>
+    </footer>
+    <script is:inline src="/assets/site-v21.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import services from '../data/services.json';
+interface Props {lang: 'ar' | 'en'}
+const {lang} = Astro.props;
+const ar = lang === 'ar';
+const base = ar ? '' : '/en';
+const title = ar ? 'خدماتنا' : 'Our services';
+const description = ar ? 'ثمانية تخصصات تشغيلية واستشارية تدعم إدارات شركتك عن بُعد.' : 'Eight operational and advisory specialties supporting your business remotely.';
+---
+<SiteLayout lang={lang} title={`${title} | OneStep`} description={description} route="/services/" hero={true}>
+  <div class="hero directory-hero"><div class="hero-copy"><span class="eyebrow">{ar ? 'شريكك التشغيلي والاستشاري' : 'Your operational & advisory partner'}</span><h1>{ar ? 'خبرات مترابطة.' : 'Integrated expertise.'}<br/><span class="accent">{ar ? 'لأعمال أكثر انضباطًا.' : 'For better operations.'}</span></h1><p>{description}</p><div class="actions"><a class="gold" href={`${base}/#assessment`}>{ar ? 'اطلب جلسة تقييم' : 'Request an assessment'}</a><a class="outline" href="#service-directory">{ar ? 'استكشف التخصصات' : 'Explore specialties'}</a></div></div><div class="hero-image" role="img" aria-label={ar ? 'صورة توضيحية لبيئة أعمال تطل على الرياض' : 'Illustrative business setting overlooking Riyadh'}></div></div>
+  <section class="paper directory-section" id="service-directory"><div class="wrap"><span class="eyebrow">{ar ? 'خدمات OneStep' : 'OneStep services'}</span><h2>{ar ? 'ثمانية تخصصات تدير أعمالك بكفاءة' : 'Eight specialties for your business'}</h2>
+    <div class="directory-grid">
+      {services.map(s=><a class="directory-card" href={`${base}/services/${s.slug}/`}><div class="directory-photo" style={`--photo:url('/assets/${s.image}.webp')`} aria-hidden="true"><span>{String(s.id).padStart(2,'0')}</span></div><div class="directory-copy"><h3>{s[lang].name}</h3><p>{s[lang].description}</p><span class="text-link">{ar ? 'تفاصيل الخدمة' : 'Service details'} <span aria-hidden="true">↗</span></span></div></a>)}
+    </div>
+  </div></section>
+  <section class="dark detail-cta"><div class="wrap"><div><span class="eyebrow">{ar ? 'لنبدأ بخطوة واحدة' : 'Take the first step'}</span><h2>{ar ? 'لست متأكدًا من الخدمة المناسبة؟' : 'Not sure which service fits?'}</h2><p>{ar ? 'اطلب جلسة تقييم أولية لمدة 60 دقيقة لتحديد أولوياتك.' : 'Request a 60-minute initial assessment to clarify your priorities.'}</p></div><a class="gold" href={`${base}/#assessment`}>{ar ? 'اطلب جلسة تقييم' : 'Request assessment'}</a></div></section>
+</SiteLayout>
